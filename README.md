@@ -1,6 +1,6 @@
 # LoopFit
 
-A fashion exchange prototype combining YouCam AI appearance previews with two- and three-person clothing exchanges. Built for the YouCam hackathon.
+A circular fashion exchange prototype combining YouCam AI appearance previews with two- and three-person clothing exchanges.
 
 ## Deployed websites
 
@@ -13,6 +13,12 @@ The Render homepage and AI Studio interface open without sign-in. The homepage i
 One gift can unlock the piece someone actually chose. In **Your circle → Open Circle**, a recipient opts in to receive without swapping and saves wanted pieces. A donor lists a gift. The matcher finds a direct gift or a gift-plus-swap chain: donor gives cardigan to swapper, who gives a shirt to the final recipient. Every participant approves and each recipient confirms receipt. Donors do not submit fictional receipt confirmations.
 
 Gift chains share reservations with ordinary swaps. Changing a request invalidates pending proposals, and partial handovers remain protected. This is invitation-based community exchange, not verified charity eligibility or delivery fulfillment.
+
+### No-sign-in judge walkthrough
+
+Open `/judge-demo` on the Render demo to interact with a clearly labeled sample: run the same Open Circle matcher, propose a chain, approve as each fictional participant, and confirm each recipient handover. The sample stays in page memory and is not a real event or a pilot result. Real shared events remain invitation-only and use independent accounts.
+
+Real communities can optionally include a same-day meetup time in an Open Circle proposal. Participants choose the public meetup point and time themselves; the time zone is included in the proposal. LoopFit does not dispatch couriers or guarantee delivery speed.
 
 ## What works
 - Editorial wardrobe demo with clearly labeled seeded participants.
@@ -68,6 +74,7 @@ This project targets Sites on Cloudflare Workers with D1 (`DB`) and R2 (`BUCKET`
 
 ## Submission material
 - `docs/SUBMISSION.md`: project description and submission checklist.
+- `/judge-demo`: interactive no-sign-in walkthrough of the gift-to-request chain.
 - `docs/screenshots/`: application screenshots.
 - `presentation/LoopFit-demo.pptx`: two-slide visual introduction.
 - `presentation/demo-script.md`: recording sequence, including the new matching features.

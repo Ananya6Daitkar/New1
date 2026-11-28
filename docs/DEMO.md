@@ -1,5 +1,17 @@
 # LoopFit — demo and launch notes
 
+## LaunchPad judge demo (about 2 minutes)
+
+Open the public Render URL and choose **Try the no-sign-in demo**, or go directly to `/judge-demo`. This walkthrough runs locally in the page and does not require an account.
+
+1. **0:00–0:20 — Show the gap.** “Asha is giving away a cardigan. Noor wants Maya’s shirt but has nothing to offer. A direct swap cannot connect them.”
+2. **0:20–0:45 — Run the matcher.** Click **Run the Open Circle matcher**. Show the two links and the reason each piece matches: a gift Maya saved, then a shirt Noor saved while opting in to receive without swapping.
+3. **0:45–1:15 — Set a quick meetup and get the shared yes.** Choose a nearby public meetup point and a same-day time, then approve as Asha, Maya and Noor. Point out that the pieces remain unreserved until all three approve and that the time zone is visible.
+4. **1:15–1:40 — Confirm receipts.** Confirm each recipient handover separately. Show the completed sample count and say clearly that these are simulated interactions, not pilot results.
+5. **1:40–2:00 — Explain the real product.** “People can organize a circle in their local community. Each person uses their own account, listings use original photos and measurements, and only recipients confirm receipt. We report completed handovers, not estimated carbon savings.” Show `/events?view=open` briefly, then end.
+
+Do not present sample participants, sample garment images or the walkthrough's completed count as real users, real exchanges or impact evidence. Add a real YouCam preview only if the output and deletion flow have been verified with consenting photos.
+
 ## The pitch
 Most clothing swaps need two people to want each other's clothes. LoopFit connects a third wardrobe: Asha wants Maya's cardigan, Maya wants Noor's overshirt, and Noor wants Asha's shirt. A closed loop gives each person a piece they actually chose.
 
